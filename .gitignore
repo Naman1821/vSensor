@@ -1,0 +1,20 @@
+# Kernel build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.order
+*.symvers
+.*.cmd
+.tmp_versions/
+Module.symvers
+modules.order
+
+# User app binary
+user_app
+
+# Editor / OS
+.DS_Store
+*~
+*.swp
